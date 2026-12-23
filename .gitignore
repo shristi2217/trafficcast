@@ -1,0 +1,26 @@
+# Python
+venv/
+venv_old/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+.next/
+out/
+
+# Build files
+dist/
+build/
+
+# Operating system
+.DS_Store

@@ -1,0 +1,49 @@
+{
+  "routes": [
+    {
+      "id": "andheri-bkc",
+      "origin": "Andheri West",
+      "destination": "Bandra Kurla Complex",
+      "distance_km": 14,
+      "base_minutes": 38,
+      "profiles": [
+        {"start": 0, "end": 6, "multiplier": 0.85},
+        {"start": 6, "end": 7, "multiplier": 1.05},
+        {"start": 7, "end": 10, "multiplier": 1.65},
+        {"start": 10, "end": 16, "multiplier": 1.15},
+        {"start": 16, "end": 20, "multiplier": 1.55},
+        {"start": 20, "end": 24, "multiplier": 1.0}
+      ]
+    },
+    {
+      "id": "goregaon-bkc",
+      "origin": "Goregaon West",
+      "destination": "Bandra Kurla Complex",
+      "distance_km": 19,
+      "base_minutes": 48,
+      "profiles": [
+        {"start": 0, "end": 6, "multiplier": 0.85},
+        {"start": 6, "end": 7, "multiplier": 1.05},
+        {"start": 7, "end": 10, "multiplier": 1.7},
+        {"start": 10, "end": 16, "multiplier": 1.15},
+        {"start": 16, "end": 20, "multiplier": 1.6},
+        {"start": 20, "end": 24, "multiplier": 1.0}
+      ]
+    },
+    {
+      "id": "powai-bkc",
+      "origin": "Powai",
+      "destination": "Bandra Kurla Complex",
+      "distance_km": 11,
+      "base_minutes": 30,
+      "profiles": [
+        {"start": 0, "end": 6, "multiplier": 0.8},
+        {"start": 6, "end": 7, "multiplier": 1.0},
+        {"start": 7, "end": 10, "multiplier": 1.5},
+        {"start": 10, "end": 16, "multiplier": 1.1},
+        {"start": 16, "end": 20, "multiplier": 1.45},
+        {"start": 20, "end": 24, "multiplier": 0.95}
+      ]
+    }
+  ]
+}
